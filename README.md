@@ -1,5 +1,6 @@
 **Applied AI Solutions for Business and Technology**<br>
 **Mani**<br>
+
 **Reflection section**<br>
 Throughout this course, I gained hands-on experience with different machine learning algorithms and learned how they can be applied to real-world business problems. I worked on Classification, Support Vector Machines, Decision Trees, Dimensionality Reduction, Artificial Neural Networks, and Natural Language Processing.
 
